@@ -27,4 +27,4 @@ R&D-проект (прототип) по парсингу RSS-потоков.
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/Ruzilya372/event-monitoring-bot.git]
+   git clone [https://github.com/Ruzi-167/event-monitoring-bot.git]
